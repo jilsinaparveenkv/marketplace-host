@@ -26,7 +26,7 @@ export default function Hero() {
           <p className="text-lg text-gray-300 font-medium justify-around">
           Liberty NFT Market is a really cool and professional design for your NFT websites. This HTML
 CSS template is based on Bootstrap v5 and it is designed for NFT related web portals. Liberty
-can be freely downloaded from TemplateMo's free css templates.
+can be freely downloaded from TemplateMos free css templates.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
   {/* First Button (transparent) */}
@@ -61,7 +61,7 @@ can be freely downloaded from TemplateMo's free css templates.
         {/* Right side image */}
         <div className="flex justify-center">
           <Image
-            src="/images/vr-guy.png" // 👈 replace with your figma export
+            src="/images/vr-guy.png" // 
             alt="VR Guy"
             width={500}
             height={500}
